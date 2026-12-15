@@ -1,127 +1,146 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GIS mapping portfolio showcasing practical QGIS projects, geospatial data mapping, digitization and spatial analysis by Bindu Madhavi.">
+    <meta name="theme-color" content="#081522">
     <title>Bindu Madhavi | GIS Mapping Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <nav class="navbar">
-        <h2>BM<span>.</span> GIS</h2>
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home">BM<span>.</span> GIS</a>
         <div class="nav-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
             <a href="#contact">Contact</a>
         </div>
     </nav>
 </header>
 
+<main>
 <section id="home" class="hero">
     <div class="hero-content">
         <p class="tag">GIS MAPPING PORTFOLIO</p>
         <h1>Hi, I'm <span>Bindu Madhavi</span></h1>
         <h2>Aspiring GIS Mapping Associate</h2>
-        <p>
-            Passionate about GIS mapping, spatial data,
-            digital maps and geospatial analysis using QGIS.
-        </p>
-        <a href="#projects" class="btn">Explore My Projects</a>
-        <a href="Bindu-Madhavi-GIS-Resume.pdf"
-   class="btn resume-btn" download>
-   Download My Resume
-</a>
+        <p class="hero-summary">Entry-level GIS professional building practical skills in QGIS, geospatial data mapping, digitization and spatial analysis through hands-on projects.</p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn">Explore My Projects</a>
+            <a href="Bindu-Madhavi-GIS-Resume.pdf" class="btn resume-btn" target="_blank" rel="noopener">View Resume (PDF)</a>
+        </div>
+        <p class="hero-note">Open to entry-level GIS mapping opportunities.</p>
     </div>
-    <div class="hero-map">
+    <div class="hero-map" aria-label="GIS portfolio graphic">
+        <div class="map-grid"></div>
         <div class="map-circle">GIS</div>
+        <span class="map-point point-one"></span>
+        <span class="map-point point-two"></span>
+        <span class="map-point point-three"></span>
     </div>
 </section>
 
 <section id="about" class="section">
+    <p class="section-kicker">PROFILE</p>
     <h2>About Me</h2>
-    <p>
-        I am a 2025 Computer Science and Engineering graduate
-        interested in GIS mapping and geospatial technology.
-        I am developing practical skills through hands-on
-        mapping projects using QGIS and OpenStreetMap.
-    </p>
+    <p class="section-lead">I am a 2025 Computer Science and Engineering graduate interested in GIS mapping and geospatial technology. I am developing practical experience through independent projects using QGIS, OpenStreetMap and publicly available geospatial datasets. I enjoy organizing spatial data, creating clear maps and learning reliable mapping workflows.</p>
 </section>
 
-<section id="skills" class="section">
+<section id="skills" class="section section-alt">
+    <p class="section-kicker">WHAT I WORK WITH</p>
     <h2>Technical Skills</h2>
     <div class="skills">
         <span>QGIS</span>
         <span>GIS Data Mapping</span>
-        <span>Building Digitization</span>
+        <span>Building Footprint Digitization</span>
         <span>Vector Data</span>
         <span>Raster Data</span>
-        <span>Attribute Tables</span>
+        <span>Attribute Table Management</span>
+        <span>Geometry Validation</span>
         <span>OpenStreetMap</span>
-        <span>Excel</span>
+        <span>DEM &amp; Slope Analysis</span>
+        <span>Microsoft Excel</span>
         <span>Power BI</span>
     </div>
 </section>
 
-
 <section id="projects" class="section">
-    <h2>My GIS Projects</h2>
-    <p class="project-intro">
-        Practical GIS mapping projects created using QGIS.
-    </p>
-
+    <p class="section-kicker">SELECTED WORK</p>
+    <h2>GIS Projects</h2>
+    <p class="project-intro">Practical projects demonstrating mapping, data preparation, digitization and introductory spatial analysis using QGIS.</p>
     <div class="project-grid">
-
-        <div class="project-card">
-            <img src="images/guntur-buildings.png" alt="Guntur Building Mapping">
-            <h3>Guntur Building Digitization</h3>
-            <p>Building footprint digitization and geometry validation using QGIS.</p>
-            <span class="project-tool">QGIS | Digitization</span>
-        </div>
-
-        <div class="project-card">
-            <img src="images/vijayawada-flood.png" alt="Vijayawada Flood Mapping">
-            <h3>Vijayawada Flood Mapping</h3>
-            <p>Educational terrain-based flood susceptibility screening using DEM and slope.</p>
-            <span class="project-tool">QGIS | DEM Analysis</span>
-        </div>
-
-        <div class="project-card">
-            <img src="images/hyderabad-schools.png" alt="Hyderabad School Mapping">
-            <h3>Hyderabad School Mapping</h3>
-            <p>School location mapping and attribute data review.</p>
-            <span class="project-tool">QGIS | OpenStreetMap</span>
-        </div>
-
-        <div class="project-card">
-            <img src="images/andhra-landuse.png" alt="Andhra Pradesh Land Use">
-            <h3>Andhra Pradesh Land Use</h3>
-            <p>Land use mapping using ESA WorldCover data. Project in progress.</p>
-            <span class="project-tool">QGIS | ESA WorldCover</span>
-        </div>
-
+        <article class="project-card">
+            <img src="images/guntur-buildings.png" alt="Map output from Guntur building footprint digitization" loading="lazy">
+            <div class="project-card-content">
+                <p class="project-number">PROJECT 01</p>
+                <h3>Guntur Building Digitization</h3>
+                <p>Digitized building footprints in QGIS, maintained attribute information and checked polygon geometry for basic data quality.</p>
+                <span class="project-tool">QGIS · Digitization · Geometry Validation</span>
+            </div>
+        </article>
+        <article class="project-card">
+            <img src="images/vijayawada-flood.png" alt="Vijayawada terrain and flood susceptibility screening map" loading="lazy">
+            <div class="project-card-content">
+                <p class="project-number">PROJECT 02</p>
+                <h3>Vijayawada Terrain-Based Flood Screening</h3>
+                <p>Created an educational terrain-screening map using elevation and slope data. This is a preliminary learning exercise, not an official flood-risk assessment.</p>
+                <span class="project-tool">QGIS · DEM · Slope Analysis</span>
+                <a class="project-link" href="https://github.com/bindumadhavi6/Vijayawada-Urban-Flood-Mapping" target="_blank" rel="noopener">View GitHub project ↗</a>
+            </div>
+        </article>
+        <article class="project-card">
+            <img src="images/hyderabad-schools.png" alt="Hyderabad school locations mapping output" loading="lazy">
+            <div class="project-card-content">
+                <p class="project-number">PROJECT 03</p>
+                <h3>Hyderabad School Mapping</h3>
+                <p>Worked with school location data, reviewed attribute information and explored point mapping using OpenStreetMap data.</p>
+                <span class="project-tool">QGIS · OpenStreetMap · Point Mapping</span>
+            </div>
+        </article>
+        <article class="project-card project-in-progress">
+            <img src="images/andhra-landuse.png" alt="Andhra Pradesh land use mapping project preview" loading="lazy">
+            <div class="project-card-content">
+                <p class="project-number">PROJECT 04 · IN PROGRESS</p>
+                <h3>Andhra Pradesh Land Use Mapping</h3>
+                <p>Preparing a land-cover mapping workflow using ESA WorldCover data in QGIS. Analysis and final map are still in progress.</p>
+                <span class="project-tool">QGIS · ESA WorldCover · Raster Data</span>
+            </div>
+        </article>
     </div>
 </section>
 
-
-<section id="contact" class="section contact">
-    <h2>Let's Connect</h2>
-    <p>Interested in entry-level GIS Mapping opportunities.</p>
-    <a href="https://github.com/bindumadhavi6" target="_blank">GitHub</a>
-    <a href="https://linkedin.com/in/bindu-madhavi-tulabandula" target="_blank">LinkedIn</a>
-    <a href="mailto:tulabandulabindumadhavi2@gmail.com">
-    Email Me
-</a>
+<section id="education" class="section section-alt">
+    <p class="section-kicker">ACADEMIC BACKGROUND</p>
+    <h2>Education</h2>
+    <div class="education-card">
+        <div>
+            <h3>Bachelor of Technology – Computer Science and Engineering</h3>
+            <p>SMITW · Graduated 2025</p>
+        </div>
+        <span class="education-tag">B.Tech CSE</span>
+    </div>
 </section>
 
-<footer>
-    <p>© 2026 Bindu Madhavi | GIS Mapping Portfolio</p>
-</footer>
+<section id="contact" class="section contact">
+    <p class="section-kicker">GET IN TOUCH</p>
+    <h2>Let's Connect</h2>
+    <p>Interested in discussing entry-level GIS mapping opportunities or viewing my project work.</p>
+    <div class="contact-actions">
+        <a href="https://github.com/bindumadhavi6" target="_blank" rel="noopener">GitHub Profile ↗</a>
+        <a href="https://linkedin.com/in/bindu-madhavi-tulabandula" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+    </div>
+</section>
+</main>
 
+<footer>
+    <p>© 2026 Bindu Madhavi · GIS Mapping Portfolio</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
